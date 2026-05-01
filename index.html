@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubham Tyagi Properties</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0f1b3d',
+            navyLight: '#1a2d5a',
+            gold: '#c9a84c',
+            goldLight: '#e8d48b'
+          },
+          fontFamily: {
+            heading: ['Playfair Display', 'serif'],
+            body: ['DM Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    .fade-in { animation: fadeIn 0.8s ease forwards; opacity: 0; }
+    .fade-in-delay { animation: fadeIn 0.8s ease 0.2s forwards; opacity: 0; }
+    .fade-in-delay-2 { animation: fadeIn 0.8s ease 0.4s forwards; opacity: 0; }
+    @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } from { opacity: 0; transform: translateY(20px); } }
+    .hero-bg { background: linear-gradient(135deg, #0f1b3d 0%, #1a2d5a 50%, #0f1b3d 100%); position: relative; overflow: hidden; }
+    .hero-bg::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a84c' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+    .property-card:hover { transform: translateY(-4px); }
+    .whatsapp-float { position: fixed; bottom: 24px; right: 24px; z-index: 50; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+ </head>
+ <body class="h-full font-body bg-white text-gray-800 overflow-auto">
+  <div class="w-full min-h-full"><!-- Navbar -->
+   <nav class="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-sm border-b border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+     <div class="flex items-center gap-2">
+      <div class="w-10 h-10 bg-gold rounded-lg flex items-center justify-center"><i data-lucide="building-2" class="w-5 h-5 text-navy"></i>
+      </div>
+      <div><span class="font-heading font-bold text-white text-lg leading-tight block">Shubham Tyagi</span> <span class="text-gold text-xs tracking-wider uppercase">Properties</span>
+      </div>
+     </div><a href="tel:9149656978" class="hidden sm:flex items-center gap-2 bg-gold text-navy font-semibold px-4 py-2 rounded-lg text-sm hover:bg-goldLight transition"> <i data-lucide="phone" class="w-4 h-4"></i> 9149656978 </a> <a href="tel:9149656978" class="sm:hidden bg-gold text-navy p-2 rounded-lg"> <i data-lucide="phone" class="w-5 h-5"></i> </a>
+    </div>
+   </nav><!-- Hero -->
+   <section class="hero-bg pt-24 pb-20 px-4 md:pt-32 md:pb-28">
+    <div class="max-w-6xl mx-auto text-center relative z-10">
+     <div class="fade-in"><span class="inline-block bg-gold/20 text-gold px-4 py-1.5 rounded-full text-sm font-medium mb-6 border border-gold/30">🏠 Trusted Property Dealer in Ghaziabad</span>
+     </div>
+     <h1 id="hero-heading" class="font-heading text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6 fade-in-delay">Your Dream Property,<br><span class="text-gold">Our Responsibility</span></h1>
+     <p id="hero-subtext" class="text-lg md:text-xl text-gray-300 mb-10 fade-in-delay-2">Buy, Sell &amp; Invest in Ghaziabad</p>
+     <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-delay-2"><a href="tel:9149656978" class="bg-gold text-navy font-bold px-8 py-4 rounded-xl text-lg hover:bg-goldLight transition flex items-center justify-center gap-2 shadow-lg shadow-gold/20"> <i data-lucide="phone-call" class="w-5 h-5"></i> Call Now </a> <a href="https://wa.me/919149656978?text=Hi%2C%20I%20want%20to%20book%20a%20site%20visit" target="_blank" rel="noopener noreferrer" class="bg-white/10 text-white font-bold px-8 py-4 rounded-xl text-lg hover:bg-white/20 transition border border-white/20 flex items-center justify-center gap-2"> <i data-lucide="calendar" class="w-5 h-5"></i> Book Site Visit </a>
+     </div><!-- Stats -->
+     <div class="mt-14 grid grid-cols-3 gap-4 max-w-md mx-auto">
+      <div class="text-center">
+       <div class="text-gold font-heading text-2xl md:text-3xl font-bold">
+        500+
+       </div>
+       <div class="text-gray-400 text-xs mt-1">
+        Happy Clients
+       </div>
+      </div>
+      <div class="text-center border-x border-white/10">
+       <div class="text-gold font-heading text-2xl md:text-3xl font-bold">
+        10+
+       </div>
+       <div class="text-gray-400 text-xs mt-1">
+        Years Exp.
+       </div>
+      </div>
+      <div class="text-center">
+       <div class="text-gold font-heading text-2xl md:text-3xl font-bold">
+        200+
+       </div>
+       <div class="text-gray-400 text-xs mt-1">
+        Properties
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- About -->
+   <section class="py-16 px-4 bg-gray-50">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+     <div><span class="text-gold font-semibold text-sm uppercase tracking-wider">About Us</span>
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mt-2 mb-6">Trusted Name in<br>
+       Ghaziabad Real Estate</h2>
+      <p id="about-text" class="text-gray-600 leading-relaxed mb-6">With over a decade of experience, Shubham Tyagi Properties is your trusted partner for buying, selling, and investing in Ghaziabad. We believe in honesty, transparency, and delivering the best deals to our valued clients. Your satisfaction is our priority — every property we recommend is personally verified for quality and value.</p>
+      <div class="flex gap-4">
+       <div class="flex items-center gap-2 text-sm text-navy font-medium">
+        <i data-lucide="check-circle" class="w-4 h-4 text-gold"></i> Honest Deals
+       </div>
+       <div class="flex items-center gap-2 text-sm text-navy font-medium">
+        <i data-lucide="check-circle" class="w-4 h-4 text-gold"></i> Client First
+       </div>
+       <div class="flex items-center gap-2 text-sm text-navy font-medium">
+        <i data-lucide="check-circle" class="w-4 h-4 text-gold"></i> Best Prices
+       </div>
+      </div>
+     </div>
+     <div class="bg-navy rounded-2xl p-8 text-center">
+      <div class="w-24 h-24 bg-gold/20 rounded-full mx-auto mb-4 flex items-center justify-center"><i data-lucide="user" class="w-12 h-12 text-gold"></i>
+      </div>
+      <h3 class="font-heading text-xl font-bold text-white">Shubham Tyagi</h3>
+      <p class="text-gold text-sm mt-1">Founder &amp; Property Consultant</p>
+      <p class="text-gray-400 text-sm mt-3">Helping families find their perfect home since 2014</p>
+     </div>
+    </div>
+   </section><!-- Services -->
+   <section class="py-16 px-4">
+    <div class="max-w-5xl mx-auto text-center"><span class="text-gold font-semibold text-sm uppercase tracking-wider">Our Services</span>
+     <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mt-2 mb-12">What We Offer</h2>
+     <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white border border-gray-100 rounded-2xl p-8 hover:shadow-xl hover:border-gold/30 transition-all duration-300">
+       <div class="w-14 h-14 bg-navy rounded-xl flex items-center justify-center mx-auto mb-5">
+        <i data-lucide="home" class="w-7 h-7 text-gold"></i>
+       </div>
+       <h3 class="font-heading text-xl font-bold text-navy mb-3">Residential Properties</h3>
+       <p class="text-gray-500 text-sm">Flats, apartments, villas &amp; houses in prime Ghaziabad locations</p>
+      </div>
+      <div class="bg-white border border-gray-100 rounded-2xl p-8 hover:shadow-xl hover:border-gold/30 transition-all duration-300">
+       <div class="w-14 h-14 bg-navy rounded-xl flex items-center justify-center mx-auto mb-5">
+        <i data-lucide="building" class="w-7 h-7 text-gold"></i>
+       </div>
+       <h3 class="font-heading text-xl font-bold text-navy mb-3">Commercial Properties</h3>
+       <p class="text-gray-500 text-sm">Shops, offices &amp; commercial spaces for your business needs</p>
+      </div>
+      <div class="bg-white border border-gray-100 rounded-2xl p-8 hover:shadow-xl hover:border-gold/30 transition-all duration-300">
+       <div class="w-14 h-14 bg-navy rounded-xl flex items-center justify-center mx-auto mb-5">
+        <i data-lucide="map-pin" class="w-7 h-7 text-gold"></i>
+       </div>
+       <h3 class="font-heading text-xl font-bold text-navy mb-3">Plots &amp; Land</h3>
+       <p class="text-gray-500 text-sm">Verified residential &amp; commercial plots at best market rates</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Why Choose Us -->
+   <section class="py-16 px-4 bg-navy">
+    <div class="max-w-5xl mx-auto text-center"><span class="text-gold font-semibold text-sm uppercase tracking-wider">Why Choose Us</span>
+     <h2 class="font-heading text-3xl md:text-4xl font-bold text-white mt-2 mb-12">The Shubham Tyagi Advantage</h2>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition"><i data-lucide="shield-check" class="w-8 h-8 text-gold mx-auto mb-3"></i>
+       <p class="text-white font-medium text-sm">Verified Properties</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition"><i data-lucide="indian-rupee" class="w-8 h-8 text-gold mx-auto mb-3"></i>
+       <p class="text-white font-medium text-sm">Best Price Deals</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition"><i data-lucide="car" class="w-8 h-8 text-gold mx-auto mb-3"></i>
+       <p class="text-white font-medium text-sm">Site Visit Available</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition"><i data-lucide="heart-handshake" class="w-8 h-8 text-gold mx-auto mb-3"></i>
+       <p class="text-white font-medium text-sm">Honest &amp; Transparent</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Property Showcase -->
+   <section class="py-16 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+     <div class="text-center mb-12"><span class="text-gold font-semibold text-sm uppercase tracking-wider">Featured Properties</span>
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mt-2">Hot Deals in Ghaziabad</h2>
+     </div>
+     <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 property-card">
+       <div class="h-48 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center">
+        <i data-lucide="home" class="w-16 h-16 text-gold/40"></i>
+       </div>
+       <div class="p-5">
+        <div class="flex items-center justify-between mb-2"><span class="bg-gold/10 text-gold text-xs font-semibold px-2 py-1 rounded">Residential</span> <span class="text-navy font-bold">₹45 Lac</span>
+        </div>
+        <h3 class="font-heading font-bold text-navy text-lg">2 BHK Flat, Indirapuram</h3>
+        <p class="text-gray-500 text-sm mt-1 flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3"></i> Indirapuram, Ghaziabad</p><a href="tel:9149656978" class="mt-4 block text-center bg-navy text-white font-medium py-2.5 rounded-lg hover:bg-navyLight transition text-sm">Enquire Now</a>
+       </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 property-card">
+       <div class="h-48 bg-gradient-to-br from-navyLight to-navy flex items-center justify-center">
+        <i data-lucide="building" class="w-16 h-16 text-gold/40"></i>
+       </div>
+       <div class="p-5">
+        <div class="flex items-center justify-between mb-2"><span class="bg-gold/10 text-gold text-xs font-semibold px-2 py-1 rounded">Commercial</span> <span class="text-navy font-bold">₹85 Lac</span>
+        </div>
+        <h3 class="font-heading font-bold text-navy text-lg">Shop, Vaishali Sector 4</h3>
+        <p class="text-gray-500 text-sm mt-1 flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3"></i> Vaishali, Ghaziabad</p><a href="tel:9149656978" class="mt-4 block text-center bg-navy text-white font-medium py-2.5 rounded-lg hover:bg-navyLight transition text-sm">Enquire Now</a>
+       </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 property-card">
+       <div class="h-48 bg-gradient-to-br from-navy to-navyLight flex items-center justify-center">
+        <i data-lucide="map-pin" class="w-16 h-16 text-gold/40"></i>
+       </div>
+       <div class="p-5">
+        <div class="flex items-center justify-between mb-2"><span class="bg-gold/10 text-gold text-xs font-semibold px-2 py-1 rounded">Plot</span> <span class="text-navy font-bold">₹32 Lac</span>
+        </div>
+        <h3 class="font-heading font-bold text-navy text-lg">150 Sq Yd Plot, Raj Nagar</h3>
+        <p class="text-gray-500 text-sm mt-1 flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3"></i> Raj Nagar Extension</p><a href="tel:9149656978" class="mt-4 block text-center bg-navy text-white font-medium py-2.5 rounded-lg hover:bg-navyLight transition text-sm">Enquire Now</a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact -->
+   <section class="py-16 px-4" id="contact">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
+     <div><span class="text-gold font-semibold text-sm uppercase tracking-wider">Get In Touch</span>
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mt-2 mb-6">Let's Find Your<br>
+       Perfect Property</h2>
+      <div class="space-y-4"><a href="tel:9149656978" class="flex items-center gap-4 p-4 bg-gray-50 rounded-xl hover:bg-gold/5 transition">
+        <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center">
+         <i data-lucide="phone" class="w-5 h-5 text-gold"></i>
+        </div>
+        <div>
+         <p class="text-sm text-gray-500">Call Us</p>
+         <p class="font-bold text-navy">9149656978</p>
+        </div></a> <a href="https://wa.me/919149656978" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 bg-gray-50 rounded-xl hover:bg-green-50 transition">
+        <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center">
+         <i data-lucide="message-circle" class="w-5 h-5 text-white"></i>
+        </div>
+        <div>
+         <p class="text-sm text-gray-500">WhatsApp</p>
+         <p class="font-bold text-navy">Chat with us</p>
+        </div></a>
+       <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-xl">
+        <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center">
+         <i data-lucide="map-pin" class="w-5 h-5 text-gold"></i>
+        </div>
+        <div>
+         <p class="text-sm text-gray-500">Location</p>
+         <p class="font-bold text-navy">Ghaziabad, Uttar Pradesh</p>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div>
+      <form id="contact-form" class="bg-gray-50 rounded-2xl p-8">
+       <h3 class="font-heading text-xl font-bold text-navy mb-6">Send Us a Message</h3>
+       <div class="space-y-4">
+        <div><label for="name" class="text-sm font-medium text-gray-700 block mb-1">Your Name</label> <input type="text" id="name" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-gold focus:ring-1 focus:ring-gold outline-none transition" placeholder="Enter your name">
+        </div>
+        <div><label for="phone" class="text-sm font-medium text-gray-700 block mb-1">Phone Number</label> <input type="tel" id="phone" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-gold focus:ring-1 focus:ring-gold outline-none transition" placeholder="Enter phone number">
+        </div>
+        <div><label for="message" class="text-sm font-medium text-gray-700 block mb-1">Message</label> <textarea id="message" rows="3" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-gold focus:ring-1 focus:ring-gold outline-none transition resize-none" placeholder="I'm looking for..."></textarea>
+        </div><button type="submit" id="submit-btn" class="w-full bg-gold text-navy font-bold py-3.5 rounded-lg hover:bg-goldLight transition flex items-center justify-center gap-2"> <i data-lucide="send" class="w-4 h-4"></i> Send Message </button>
+        <div id="form-status" class="hidden text-center text-sm font-medium py-2 rounded-lg"></div>
+       </div>
+      </form>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-navy py-10 px-4">
+    <div class="max-w-5xl mx-auto text-center">
+     <div class="flex items-center justify-center gap-2 mb-4">
+      <div class="w-8 h-8 bg-gold rounded-lg flex items-center justify-center">
+       <i data-lucide="building-2" class="w-4 h-4 text-navy"></i>
+      </div><span class="font-heading font-bold text-white text-lg">Shubham Tyagi Properties</span>
+     </div>
+     <p id="footer-tagline" class="text-gold font-medium text-lg mb-2">Find • Trust • Own</p>
+     <p class="text-gray-400 text-sm mb-6">Ghaziabad, Uttar Pradesh, India</p>
+     <div class="flex justify-center gap-4 mb-6"><a href="https://wa.me/919149656978" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-gold/20 transition"><i data-lucide="message-circle" class="w-5 h-5 text-white"></i></a> <a href="tel:9149656978" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-gold/20 transition"><i data-lucide="phone" class="w-5 h-5 text-white"></i></a> <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-gold/20 transition"><i data-lucide="instagram" class="w-5 h-5 text-white"></i></a> <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-gold/20 transition"><i data-lucide="facebook" class="w-5 h-5 text-white"></i></a>
+     </div>
+     <p class="text-gray-500 text-xs">© 2024 Shubham Tyagi Properties. All rights reserved.</p>
+    </div>
+   </footer><!-- WhatsApp Float --> <a href="https://wa.me/919149656978" target="_blank" rel="noopener noreferrer" class="whatsapp-float bg-green-500 w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition hover:scale-110"> <i data-lucide="message-circle" class="w-7 h-7 text-white"></i> </a>
+  </div>
+  <script>
+    const defaultConfig = {
+      hero_heading: 'Your Dream Property, Our Responsibility',
+      hero_subtext: 'Buy, Sell & Invest in Ghaziabad',
+      about_text: 'With over a decade of experience, Shubham Tyagi Properties is your trusted partner for buying, selling, and investing in Ghaziabad. We believe in honesty, transparency, and delivering the best deals to our valued clients. Your satisfaction is our priority — every property we recommend is personally verified for quality and value.',
+      footer_tagline: 'Find • Trust • Own',
+      background_color: '#ffffff',
+      surface_color: '#0f1b3d',
+      text_color: '#1a2d5a',
+      primary_action: '#c9a84c',
+      secondary_action: '#1a2d5a',
+      font_family: 'Playfair Display',
+      font_size: 16
+    };
+
+    function applyConfig(config) {
+      const h = document.getElementById('hero-heading');
+      if (h) h.innerHTML = (config.hero_heading || defaultConfig.hero_heading).replace(',', ',<br><span class="text-gold">') + '</span>';
+      const s = document.getElementById('hero-subtext');
+      if (s) s.textContent = config.hero_subtext || defaultConfig.hero_subtext;
+      const a = document.getElementById('about-text');
+      if (a) a.textContent = config.about_text || defaultConfig.about_text;
+      const f = document.getElementById('footer-tagline');
+      if (f) f.textContent = config.footer_tagline || defaultConfig.footer_tagline;
+
+      document.querySelectorAll('.font-heading').forEach(el => {
+        el.style.fontFamily = `${config.font_family || defaultConfig.font_family}, serif`;
+      });
+
+      const base = config.font_size || defaultConfig.font_size;
+      document.body.style.fontSize = `${base}px`;
+    }
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => applyConfig(config),
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.primary_action || defaultConfig.primary_action, set: (v) => { config.primary_action = v; window.elementSdk.setConfig({ primary_action: v }); } },
+          { get: () => config.secondary_action || defaultConfig.secondary_action, set: (v) => { config.secondary_action = v; window.elementSdk.setConfig({ secondary_action: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ['hero_heading', config.hero_heading || defaultConfig.hero_heading],
+        ['hero_subtext', config.hero_subtext || defaultConfig.hero_subtext],
+        ['about_text', config.about_text || defaultConfig.about_text],
+        ['footer_tagline', config.footer_tagline || defaultConfig.footer_tagline]
+      ])
+    });
+
+    // Data SDK for contact form
+    const dataHandler = { onDataChanged(data) {} };
+
+    (async () => {
+      const r = await window.dataSdk.init(dataHandler);
+      if (!r.isOk) console.error('Data SDK init failed');
+    })();
+
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      const status = document.getElementById('form-status');
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !phone) return;
+
+      btn.disabled = true;
+      btn.innerHTML = '<span class="animate-pulse">Sending...</span>';
+
+      const result = await window.dataSdk.create({ name, phone, message, submitted_at: new Date().toISOString() });
+
+      if (result.isOk) {
+        status.className = 'text-center text-sm font-medium py-2 rounded-lg bg-green-100 text-green-700';
+        status.textContent = '✓ Message sent! We will contact you soon.';
+        status.classList.remove('hidden');
+        e.target.reset();
+      } else {
+        status.className = 'text-center text-sm font-medium py-2 rounded-lg bg-red-100 text-red-700';
+        status.textContent = 'Failed to send. Please call us directly.';
+        status.classList.remove('hidden');
+      }
+
+      btn.disabled = false;
+      btn.innerHTML = '<i data-lucide="send" class="w-4 h-4"></i> Send Message';
+      lucide.createIcons();
+      setTimeout(() => status.classList.add('hidden'), 5000);
+    });
+
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f4f10b20385a775',t:'MTc3NzY0MTQzNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
